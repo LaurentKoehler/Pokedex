@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+	themes: pokedex --default;
+}
+
+@plugin "daisyui/theme" {
+	name: "pokedex";
+	default: true;
+	prefersdark: false;
+	color-scheme: light;
+
+	/* Surfaces */
+	--color-base-100: #f8fafc;
+	--color-base-200: #eef2f7;
+	--color-base-300: #d8e0ea;
+	--color-base-content: #172033;
+
+	/* Identité principale */
+	--color-primary: #dc2626;
+	--color-primary-content: #ffffff;
+
+	/* Actions secondaires */
+	--color-secondary: #2563eb;
+	--color-secondary-content: #ffffff;
+
+	/* Mise en avant */
+	--color-accent: #f4c430;
+	--color-accent-content: #1e293b;
+
+	/* Éléments neutres */
+	--color-neutral: #1e293b;
+	--color-neutral-content: #f8fafc;
+
+	/* États */
+	--color-info: #0369a1;
+	--color-info-content: #ffffff;
+
+	--color-success: #15803d;
+	--color-success-content: #ffffff;
+
+	--color-warning: #d97706;
+	--color-warning-content: #111827;
+
+	--color-error: #b91c1c;
+	--color-error-content: #ffffff;
+
+	/* Formes */
+	--radius-selector: 0.75rem;
+	--radius-field: 0.75rem;
+	--radius-box: 1rem;
+
+	/* Dimensions DaisyUI */
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+
+	/* Effets */
+	--depth: 1;
+	--noise: 0;
+}

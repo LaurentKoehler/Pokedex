@@ -173,24 +173,24 @@ La palette suivante reprend les couleurs documentées comme ayant été utilisé
 
 |  Type API  | Libellé français | Couleur principale | Couleur secondaire éventuelle |
 |------------|------------------|--------------------|-------------------------------|
-| `normal`   | Normal           | `#A4ACAF`          | —                             |
-| `fire`     | Feu              | `#FD7D24`          | —                             |
-| `water`    | Eau              | `#4592C4`          | —                             |
-| `electric` | Électrik         | `#EED535`          | —                             |
-| `grass`    | Plante           | `#9BCC50`          | —                             |
-| `ice`      | Glace            | `#51C4E7`          | —                             |
-| `fighting` | Combat           | `#D56723`          | —                             |
-| `poison`   | Poison           | `#B97FC9`          | —                             |
-| `ground`   | Sol              | `#F7DE3F`          | `#AB9842`                     |
-| `flying`   | Vol              | `#3DC7EF`          | `#BDB9B8`                     |
-| `psychic`  | Psy              | `#F366B9`          | —                             |
-| `bug`      | Insecte          | `#729F3F`          | —                             |
-| `rock`     | Roche            | `#A38C21`          | —                             |
-| `ghost`    | Spectre          | `#7B62A3`          | —                             |
-| `dragon`   | Dragon           | `#53A4CF`          | `#F16E57`                     |
-| `dark`     | Ténèbres         | `#707070`          | —                             |
-| `steel`    | Acier            | `#9EB7B8`          | —                             |
-| `fairy`    | Fée              | `#FDB9E9`          | —                             |
+| `normal`   |    Normal        |    `#A4ACAF`       | —                             |
+| `fire`     |    Feu           |    `#FD7D24`       | —                             |
+| `water`    |    Eau           |    `#4592C4`       | —                             |
+| `electric` |    Électrik      |    `#EED535`       | —                             |
+| `grass`    |    Plante        |    `#9BCC50`       | —                             |
+| `ice`      |    Glace         |    `#51C4E7`       | —                             |
+| `fighting` |    Combat        |    `#D56723`       | —                             |
+| `poison`   |    Poison        |    `#B97FC9`       | —                             |
+| `ground`   |    Sol           |    `#F7DE3F`       |    `#AB9842`                  |
+| `flying`   |    Vol           |    `#3DC7EF`       |    `#BDB9B8`                  |
+| `psychic`  |    Psy           |    `#F366B9`       | —                             |
+| `bug`      |    Insecte       |    `#729F3F`       | —                             |
+| `rock`     |    Roche         |    `#A38C21`       | —                             |
+| `ghost`    |    Spectre       |    `#7B62A3`       | —                             |
+| `dragon`   |    Dragon        |    `#53A4CF`       |    `#F16E57`                  |
+| `dark`     |    Ténèbres      |    `#707070`       | —                             |
+| `steel`    |    Acier         |    `#9EB7B8`       | —                             |
+| `fairy`    |    Fée           |    `#FDB9E9`       | —                             |
 
 ### Règles d’utilisation
 
